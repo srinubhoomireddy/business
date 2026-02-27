@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sri Lakshmi Supermarket - Vijayawada</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        header {
+            background: #2e7d32;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #1b5e20;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #2e7d32;
+            border-bottom: 2px solid #2e7d32;
+            padding-bottom: 5px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .price {
+            color: #e53935;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        footer {
+            background: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        .contact {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 15px;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sri Lakshmi Supermarket</h1>
+    <p>Fresh Groceries & Vegetables in Vijayawada</p>
+</header>
+
+<nav>
+    <a href="#vegetables">Vegetables</a>
+    <a href="#rice">Rice & Grains</a>
+    <a href="#grocery">Groceries</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="vegetables">
+    <h2>Fresh Vegetables</h2>
+    <div class="products">
+        <div class="card">
+            <h3>Tomato</h3>
+            <p class="price">₹30 / kg</p>
+        </div>
+        <div class="card">
+            <h3>Onion</h3>
+            <p class="price">₹25 / kg</p>
+        </div>
+        <div class="card">
+            <h3>Potato</h3>
+            <p class="price">₹20 / kg</p>
+        </div>
+    </div>
+</section>
+
+<section id="rice">
+    <h2>Rice & Grains</h2>
+    <div class="products">
+        <div class="card">
+            <h3>Sona Masuri Rice</h3>
+            <p class="price">₹55 / kg</p>
+        </div>
+        <div class="card">
+            <h3>Basmati Rice</h3>
+            <p class="price">₹90 / kg</p>
+        </div>
+        <div class="card">
+            <h3>Toor Dal</h3>
+            <p class="price">₹120 / kg</p>
+        </div>
+    </div>
+</section>
+
+<section id="grocery">
+    <h2>Grocery Items</h2>
+    <div class="products">
+        <div class="card">
+            <h3>Sunflower Oil (1L)</h3>
+            <p class="price">₹130</p>
+        </div>
+        <div class="card">
+            <h3>Sugar (1kg)</h3>
+            <p class="price">₹45</p>
+        </div>
+        <div class="card">
+            <h3>Tea Powder (500g)</h3>
+            <p class="price">₹220</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+        <p><strong>Address:</strong> Vijayawada, Andhra Pradesh</p>
+        <p><strong>Phone:</strong> +91-XXXXXXXXXX</p>
+        <p><strong>Timings:</strong> 7:00 AM – 9:00 PM (All Days Open)</p>
+
+        <a class="btn" href="https://wa.me/91XXXXXXXXXX" target="_blank">
+            WhatsApp Us
+        </a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Sri Lakshmi Supermarket | All Rights Reserved
+</footer>
+
+</body>
+</html>
